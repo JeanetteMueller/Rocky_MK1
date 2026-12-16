@@ -105,10 +105,10 @@ A switch on the transmitter toggles between two control schemes:
 
 ### Stuff to Buy
 
-- 3 × leg-count ST3020 serial servos (15 for the default 5-leg build)
-- Serial servo controller board
-- ESP32 dev board
-- FlySky 6/10 channel transmitter + receiver
+- 3 × leg-count [ST3020 Serial Servos](https://www.amazon.de/Waveshare-Precision-Programmable-Magnetic-Switchable/dp/B0CD1TL895/) (15 for the default 5-leg build)
+- [Waveshare Serial Servo controller board](https://www.amazon.de/Waveshare-Integrates-Control-Applicable-Integrate/dp/B0CJ6TP3TP)
+- [ESP WROOM 32](https://www.amazon.de/ESP32-WROOM-MicroPython-ESP-IDF-Tutorials-AI-Agent-Tutorial/dp/B0C1V3ZDDT/)
+- [FlySky 6/10 channel transmitter + receiver](https://www.amazon.de/HAWKS-WORK-10-Kanal-Sender-i6X-iA6B/dp/B0B1MLXNY7/)
 
 ### 3D Printing
 
