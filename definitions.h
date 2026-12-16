@@ -34,7 +34,7 @@ const float bodyCenterToLegsCircleRadius = 104.175; // mm
 const float coxaLength = 54.0;                      // mm
 const float thighLength = 120.0;                    // mm
 const float shinLength = 217.0 + 5.5;               // mm // shin + rubber pad
-const float minStepHeight = 30.0;
+const float minStepHeight = 40.0;
 const float centerOfMassShiftFactor = 0.4; // 0.0 = off, 1.0 = all the way to centroid
 
 // Joint limits for Rocky (in degrees). These values used to be hard-coded in
@@ -47,16 +47,16 @@ const LegLimits rockyLegLimits = {
 };
 
 // Position
-const float startBodyHeightOverGround = 160.0;            // mm
-const float startLegExtend = 280.0;                       // mm
+const float startBodyHeightOverGround = 160.0; // mm
+const float startLegExtend = 280.0;            // mm
 const float heightOffset = 0.0;
 
 // Min/Max Values
 const float maxTilt = 26.0;
 const float maxRotation = 30.0;
 const float maxStepWidth = 230.0;
-const float minHeight = 170.0; // mm
-const float maxHeight = 285.0; // mm
+const float minHeight = 170.0;              // mm
+const float maxHeight = 285.0;              // mm
 const float maxRotationBodyOnPoint = 260.0; // mm
 
 // Offset
@@ -81,8 +81,8 @@ static RobotLeg myLegs[NUMBER_OF_LEGS] = {
         minStepHeight,                // min height of foot over ground when walking
         0,                            // degree of first servo from front of robot
         -2.0f * 0,
-        rockyLegLimits,               // joint limits
-        legAxisOffset                 // Lateral axial displacement of the knee {femur, tibia} in mm
+        rockyLegLimits, // joint limits
+        legAxisOffset   // Lateral axial displacement of the knee {femur, tibia} in mm
         ),
     RobotLeg(
         bodyCenterToLegsCircleRadius, // body radius in mm
@@ -94,8 +94,8 @@ static RobotLeg myLegs[NUMBER_OF_LEGS] = {
         minStepHeight,                // min height of foot over ground when walking
         72,                           // degree of first servo from front of robot
         -2.0f * 72,
-        rockyLegLimits,               // joint limits
-        legAxisOffset                 // Lateral axial displacement of the knee {femur, tibia} in mm
+        rockyLegLimits, // joint limits
+        legAxisOffset   // Lateral axial displacement of the knee {femur, tibia} in mm
         ),
     RobotLeg(
         bodyCenterToLegsCircleRadius, // body radius in mm
@@ -107,8 +107,8 @@ static RobotLeg myLegs[NUMBER_OF_LEGS] = {
         minStepHeight,                // min height of foot over ground when walking
         144,                          // degree of first servo from front of robot
         -2.0f * 144,
-        rockyLegLimits,               // joint limits
-        legAxisOffset                 // Lateral axial displacement of the knee {femur, tibia} in mm
+        rockyLegLimits, // joint limits
+        legAxisOffset   // Lateral axial displacement of the knee {femur, tibia} in mm
         ),
     RobotLeg(
         bodyCenterToLegsCircleRadius, // body radius in mm
@@ -120,8 +120,8 @@ static RobotLeg myLegs[NUMBER_OF_LEGS] = {
         minStepHeight,                // min height of foot over ground when walking
         216,                          // degree of first servo from front of robot
         -2.0f * 216,
-        rockyLegLimits,               // joint limits
-        legAxisOffset                 // Lateral axial displacement of the knee {femur, tibia} in mm
+        rockyLegLimits, // joint limits
+        legAxisOffset   // Lateral axial displacement of the knee {femur, tibia} in mm
         ),
     RobotLeg(
         bodyCenterToLegsCircleRadius, // body radius in mm
@@ -133,6 +133,6 @@ static RobotLeg myLegs[NUMBER_OF_LEGS] = {
         minStepHeight,                // min height of foot over ground when walking
         288,                          // degree of first servo from front of robot
         -2.0f * 288,
-        rockyLegLimits,               // joint limits
-        legAxisOffset                 // Lateral axial displacement of the knee {femur, tibia} in mm
+        rockyLegLimits, // joint limits
+        legAxisOffset   // Lateral axial displacement of the knee {femur, tibia} in mm
         )};
